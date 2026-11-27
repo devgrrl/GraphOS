@@ -82,11 +82,11 @@ their source equations and independent numerical validation.
 LaplacianOS is proprietary and source-available for inspection only. No
 license is granted to use, copy, modify, distribute, or create derivative
 works from this software except under a separate written agreement with
-Ryan P. Walsh.
+Sarah M Walsh.
 
 Licensing inquiries may be made through
 [LinkedIn](https://www.linkedin.com/in/uiarchitect/) or the
-[LaplacianOS GitHub issue tracker](https://github.com/rpwalsh/LaplacianOS/issues).
+[LaplacianOS GitHub issue tracker](https://github.com/devgrrl/LaplacianOS/issues).
 Contacting the licensor does not itself grant permission; rights are granted
 only through a separate executed written agreement.
 
